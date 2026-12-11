@@ -27,7 +27,7 @@ DefaultDirName={autopf}\Translator
 DisableProgramGroupPage=yes
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
-; Matches the app's target framework, net8.0-windows10.0.17763.0.
+; Matches the app's target framework, net10.0-windows10.0.17763.0.
 MinVersion=10.0.17763
 SetupIconFile=..\Translator\icons\stack-of-books.ico
 UninstallDisplayIcon={app}\Translator.exe
