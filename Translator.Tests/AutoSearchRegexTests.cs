@@ -76,7 +76,7 @@ public class AutoSearchRegexTests
     }
 
     /// <summary>
-    /// A copied password, link or address must not go to Google Translate without the confirmation page.
+    /// Passwords, links and addresses like these get the confirmation page. Some others pass (ADR 0008).
     /// </summary>
     [Theory]
     [InlineData("hunter2")]                     // letter touching a digit
