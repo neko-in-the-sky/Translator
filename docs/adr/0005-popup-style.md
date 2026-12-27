@@ -80,6 +80,9 @@ inside it. WebView2 is a native child window, so WPF can't draw over the page.
   theme.
 - `Resources.Designer.cs` was edited by hand for the new string, as before. `ResourcesTests`
   checks that it exists in both languages.
+- **Note, 2026-12-27:** two parts of this have changed since. The magnifier and <kbd>Enter</kbd>
+  search with the current engine, not the default one (ADR 0008). The site scripts are gone: CSS
+  selectors hide those elements before the first paint (ADR 0006).
 
 The original specs are in the history of the `popup-style` branch (`SPEC*.md`, from commit
 `1af32a1`).
