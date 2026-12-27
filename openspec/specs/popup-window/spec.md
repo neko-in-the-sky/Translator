@@ -54,7 +54,7 @@ While Windows reports that presentation settings are on, or that a Store app is 
 
 ### Requirement: Placement at the cursor
 
-A lookup SHALL place the pop-up on the screen the cursor is on, with its left edge at the cursor and its top edge a configurable distance below it, 25 pixels by default. If it would run past the bottom of that screen, it goes the same distance above the cursor instead. If it would run past the right edge, it moves left until it fits.
+A lookup SHALL place the pop-up on the screen the cursor is on, with its left edge at the cursor and its top edge a configurable distance below it, 25 pixels by default. If it would run past the bottom of that screen, it goes the same distance above the cursor instead, or to the top of that screen if there isn't quite enough room. If it would run past the right edge, it moves left until it fits.
 
 #### Scenario: Room on all sides
 
@@ -67,6 +67,12 @@ A lookup SHALL place the pop-up on the screen the cursor is on, with its left ed
 - **GIVEN** a 1920 × 1080 screen at 100% scaling and a 650 × 500 pop-up
 - **WHEN** a lookup starts with the cursor at 600, 700
 - **THEN** the pop-up's top left corner is at 600, 175, so that it ends 25 pixels above the cursor
+
+#### Scenario: Not quite enough room above either
+
+- **GIVEN** a 1280 × 720 screen at 100% scaling and a 640 × 347.5 pop-up
+- **WHEN** a lookup starts with the cursor at 640, 360
+- **THEN** the pop-up's top left corner is at 640, 0, and the pop-up ends above the cursor
 
 #### Scenario: Cursor near the right edge
 

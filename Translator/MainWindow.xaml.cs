@@ -94,7 +94,9 @@ public partial class MainWindow : Window
         {
             if (args.IsFromHotkey)
             {
-                (Left, Top) = _popupSizeLocationProvider.GetLeftAndTop(this);
+                var bounds = _popupSizeLocationProvider.GetBounds(this);
+                (Width, Height) = (bounds.Width, bounds.Height);
+                (Left, Top) = (bounds.Left, bounds.Top);
             }
 
             ShowWindow();
@@ -159,7 +161,6 @@ public partial class MainWindow : Window
     {
         if (!IsVisible)
         {
-            (Width, Height) = _popupSizeLocationProvider.GetWidthAndHeight();
             Show();
         }
 
