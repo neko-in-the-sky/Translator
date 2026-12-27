@@ -68,6 +68,9 @@ are in `docs/adr/`.
 - Before writing code, commit a spec (`SPEC-<topic>.md`) and agree on it. When the work is done,
   replace the spec with an ADR in `docs/adr/NNNN-<topic>.md` (Status, Date, Context, Decision,
   Alternatives rejected, Consequences). The ADR names the commit that had the spec.
+- Don't rewrite an accepted ADR. When a later one changes part of it, add a bullet to the older one's
+  Consequences that names the newer ADR: `**Note, YYYY-MM-DD:** ...`. If the whole decision is
+  replaced, set its Status to `Superseded by ADR NNNN` instead.
 - Commit subjects are imperative and in sentence case, with no prefix or trailing period. The
   body explains why.
 - Don't push or open a PR until the change has been checked by hand in the running app.
