@@ -56,6 +56,10 @@ into a web request on its own.
 
 - A password made only of letters, such as "sunshine" or "correct horse battery staple", still
   passes Google Translate's pattern. No pattern can tell those from words.
+- **Note, 2026-12-27:** letters-only passwords aren't the only ones that pass. So do numbers
+  ("4111 1111 1111 1111"), web addresses without a slash ("example.com"), and passwords such as
+  "hunter 2" and "correct-horse!". Asking first for numbers and web addresses was considered and
+  rejected: this behaviour is intended, and the pattern stays as it is.
 - Some ordinary text gets the confirmation page with Google Translate: "COVID-19", prices with `$`,
   and percentages.
 - The word patterns allow one separator between words, so "rock ’n’ roll" gets the confirmation
